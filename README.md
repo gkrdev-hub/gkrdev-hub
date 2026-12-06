@@ -18,10 +18,6 @@ Passionate about **Artificial Intelligence, Machine Learning, and building pract
 - Improving Python and backend development skills.
 - Learning and building in public.
 
-### 🤝 Connect With Me
-- [LinkedIn](https://www.linkedin.com/in/gkrdev-hub)
-- [GitHub](https://github.com/gkrdev-hub)
-
 📌 **Open to AI/ML & Software Development Internships – 2027.**
 
 ⭐ *Learn • Build • Innovate*
